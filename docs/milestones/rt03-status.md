@@ -1,4 +1,4 @@
-﻿# RT03 â€” status e evidÃªncias
+# RT03 â€” status e evidÃªncias
 
 **Ãšltima consolidaÃ§Ã£o documental:** 04/11/2026. As entradas abaixo preservam evidÃªncias histÃ³ricas e distinguem a validaÃ§Ã£o executada nesta revisÃ£o.
 
