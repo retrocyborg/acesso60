@@ -28,3 +28,6 @@ Thumbs.db
 *.aab
 *.wav
 captures/
+
+# IDE workspace state
+.idea/
