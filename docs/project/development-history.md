@@ -278,3 +278,10 @@ Integração P1 com a frente Android (STT real) e frente de Interface (Jetpack C
 - Inspeção do `CallCommandHandler` confirmou dois caminhos: `ACTION_CALL` quando `CALL_PHONE` está concedida; `ACTION_DIAL` quando não está. O segundo caminho exige que a pessoa toque em Ligar no discador.
 - Corrigido o resumo apresentado no fallback para não afirmar que a chamada já começou. A chamada continua protegida pela confirmação explícita do comando.
 - Build após esta alteração: **A validar**; não foi executado neste ambiente.
+
+## Higienização do branch main — 01/12/2026
+
+- Atualizado `.gitignore` para excluir logs, temporários, arquivos de IDE, ZIPs e APKs/artefatos gerados, mantendo `artifacts/README.md` como instrução.
+- Removidos do índice os APKs legados `acesso60-versao 1.2.0.apk` e `acesso60-0.1.0-debug.apk`, o pacote documental ZIP e a prancha de identidade visual. Os arquivos locais não são apagados; os itens já publicados continuam recuperáveis no histórico Git.
+- Validação planejada: revisar `git diff --cached`, `git diff --cached --check` e `git check-ignore`; build/testes não fazem parte desta limpeza.
+- Pendência: confirmar no estado publicado que os binários não estão mais na ponta de `main`. Os nomes permanecem em registros históricos para preservar evidências anteriores.

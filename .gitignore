@@ -4,6 +4,10 @@
 build/
 **/local.properties
 
+# Generated logs and temporary files
+*.log
+*.tmp
+
 # IDEs
 .idea/
 *.iml
@@ -29,5 +33,6 @@ Thumbs.db
 *.wav
 captures/
 
-# IDE workspace state
-.idea/
+# Keep artifact instructions, not generated deliverables
+/artifacts/*
+!/artifacts/README.md
