@@ -1,4 +1,4 @@
-# Histórico do desenvolvimento — Acesso60
+﻿# Histórico do desenvolvimento — Acesso60
 
 **Natureza:** reconstrução das decisões registradas nas conversas, até 26/10/2026. **Não** substitui logs Git, tickets nem evidências do repositório.
 
